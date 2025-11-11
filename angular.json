@@ -27,7 +27,8 @@
               }
             ],
             "styles": [
-              "src/styles.scss"
+              "src/styles.scss",
+              "./node_modules/design-system/dist/index.css"
             ],
             "server": "src/main.server.ts",
             "outputMode": "server",
